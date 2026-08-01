@@ -1,0 +1,39 @@
+QMainWindow {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+#sidebar {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #111827, stop:1 #1f2937);
+    border: 1px solid #334155;
+}
+
+#content {
+    background: #0f172a;
+}
+
+#headerCard, #metricCard, #panel {
+    background: #111827;
+    border: 1px solid #243447;
+    border-radius: 12px;
+}
+
+QListWidget#navList {
+    background: transparent;
+    border: none;
+    color: #e2e8f0;
+}
+
+QListWidget#navList::item {
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+QListWidget#navList::item:selected {
+    background: #2563eb;
+    color: white;
+}
+
+QLabel {
+    color: #f8fafc;
+}
